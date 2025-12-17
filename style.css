@@ -1,0 +1,95 @@
+:root {
+    --primary: #4b5320; /* Olive Drab */
+    --secondary: #2b2d2f;
+    --accent: #d4af37;
+    --text: #f4f4f4;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #1a1a1a;
+    color: var(--text);
+    margin: 0;
+    line-height: 1.6;
+}
+
+header {
+    background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1599059813005-11265ba4b4ce?auto=format&fit=crop&q=80&w=1000');
+    background-size: cover;
+    text-align: center;
+    padding: 60px 20px;
+    border-bottom: 5px solid var(--primary);
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    padding: 20px;
+    background: var(--secondary);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.filter-btn {
+    background: transparent;
+    border: 2px solid var(--primary);
+    color: white;
+    padding: 10px 20px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.filter-btn.active, .filter-btn:hover {
+    background: var(--primary);
+}
+
+#tank-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+    padding: 40px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.tank-card {
+    background: #252525;
+    border-radius: 8px;
+    overflow: hidden;
+    transition: transform 0.3s;
+    border: 1px solid #333;
+}
+
+.tank-card:hover {
+    transform: translateY(-10px);
+    border-color: var(--accent);
+}
+
+.tank-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.tank-info {
+    padding: 20px;
+}
+
+.tank-info h3 {
+    margin-top: 0;
+    color: var(--accent);
+    text-transform: uppercase;
+}
+
+.spec-list {
+    font-size: 0.9em;
+    list-style: none;
+    padding: 0;
+}
+
+.spec-list li {
+    margin-bottom: 5px;
+    border-bottom: 1px solid #333;
+}
